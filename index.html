@@ -551,7 +551,7 @@ const CASES=[
  {id:'voice',name:'Voice <em>RAG</em> Assistant',tags:['Internal · MaitriAI','RAG','Speech'],
   one:'Ask about the company out loud, and hear the answer back.',
   p:'Team members and visitors needed reliable answers about the company’s services without reading the documentation.',
-  b:'A LangChain RAG pipeline over company documents in ChromaDB with Gemini 1.5 Flash, conversation history, a persona and guardrails that decline off-topic questions — plus speech-to-text in and text-to-speech out.',
+  b:'A LangChain RAG pipeline over company documents in ChromaDB with Gemini 1.5 Flash, conversation history, a persona and guardrails that decline off-topic questions — plus Voice AI(Speech to Speech(in and out),Speech-to-Text in and text-to-speech out.',
   o:'Built for internal use; the production version shipped text-only, and the demo shows the full voice loop.',
   m:[['2','input modes, voice and text'],['0','off-topic answers by design']],
   st:['LangChain','Gemini 1.5 Flash','ChromaDB','Streamlit','SpeechRecognition','pyttsx3'],
@@ -709,7 +709,7 @@ if(matchMedia('(hover:hover)').matches&&!RM){const c=$('#cur');let x=0,y=0,cx=0,
 
 /* ---------- hero graph ---------- */
 const cv=$('#graph'),ctx=cv.getContext('2d');
-const LABELS=['LLM','Langchain','LangGraph','MCP','n8n','Gemini','OpenAI','FastAPI','RAG','Kubernetes','Twilio','BigQuery','Notion','ChromaDB','Docker','Relevance AI','Streamlit','MySQL','HeyGen','Apify'];
+const LABELS=['Python','LLM','Langchain','LangGraph','MCP','N8N','OCR','ML','RAG','Microservices','Autoscaling','AWS(EC2,ECR & EKS) and GCP','NLP','Knowledge Graph','Neo4j','MySQL,Supabase','Mongodb','Async & concurrent Programming','Object Oriented Programming','Gemini','OpenAI','FastAPI','RAG','Kubernetes','Twilio','BigQuery','Notion','ChromaDB','Docker','Relevance AI','Streamlit','MySQL','HeyGen','Apify','CICD','Voice AI'];
 let GW=0,GHt=0,N=[],E=[],PK=[],mx=-999,my=-999,vis=true;const T0=performance.now();
 const rnd=s=>()=>{s=(s*16807)%2147483647;return(s-1)/2147483646};
 function buildGraph(){const dpr=Math.min(devicePixelRatio||1,2);GW=cv.clientWidth;GHt=cv.clientHeight;if(!GW||!GHt)return;cv.width=GW*dpr;cv.height=GHt*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
